@@ -1,0 +1,1 @@
+# Gimp-Computa-o-Gr-fica
